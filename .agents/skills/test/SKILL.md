@@ -1,9 +1,8 @@
 ---
 name: test
-description: Browser-test the demo path and catch regressions with Playwright. Use after each merge and before recording or judging.
+description: Prove it works. Browser-test the demo path and run evals on AI output. Use after merges, when quality needs a number, and before recording.
 ---
-1. Ensure the app runs (`npm run dev` or the deployed URL via BASE_URL).
-2. Cover the demo path first: load, upload/select demo data, run the workflow, see the result and metric.
-3. Add one test per bug fixed. Use stable selectors (`getByRole`, `data-testid`).
-4. Run the Playwright suite in `e2e/` (create it as its own Bun package if missing); on failure, read the trace, fix or file a row in `docs/CHANGES.md`.
-5. Also check: empty state, slow AI response (loading state), mobile width, console errors.
+1. Playwright in `e2e/` against `BASE_URL`. Demo path first, then empty, slow, mobile, console errors. One test per fixed bug.
+2. Evals: 20–50 real cases in `evals/cases.jsonl`. Exact checks first, LLM judge only if needed.
+3. Fix the biggest failure cluster, re-run. Max 3 rounds or until gains are under 2 points.
+4. Log score, cost and latency per round in `SPEC.md`. That table is the results slide.

@@ -1,9 +1,10 @@
 ---
 name: build
-description: Implement a feature from docs/SPEC.md autonomously end to end. Use to build the core workflow or any scoped feature. Run only when a teammate explicitly asks for it.
+description: Build a feature from SPEC.md end to end with a demo-ready UI. Run only when the human asks.
 ---
-1. Re-read `docs/SPEC.md`, `AGENTS.md`, `app/src/lib/contracts.ts`. Restate the feature and its acceptance check in 3 lines.
-2. Build the thinnest vertical slice first: data in → AI step → UI result. Real data from `data/demo/` when there is any.
-3. Use existing shadcn components; no new dependency without logging it in `docs/CHANGES.md`.
-4. Run typecheck and the relevant Playwright test; fix until green (max 3 attempts, then report blockers).
-5. Commit on the feature branch with a clear message. Summarize what works, what is stubbed.
+1. Read `SPEC.md`, `AGENTS.md`, contracts. State the feature and its done-check in 3 lines.
+2. Thinnest slice first: input → AI → visible result, on `data/demo/`.
+3. UI: one screen telling the story, one big metric, stock components, all states (empty, loading, error, success). Show AI sources; let users edit output.
+4. Check at 1920×1080 and 390px. No placeholders.
+5. Typecheck and test until green, max 3 tries.
+6. Commit. Report what works and what's stubbed.

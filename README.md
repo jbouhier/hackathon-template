@@ -2,57 +2,47 @@
 
 # Hackathon Template
 
-AI skills · repo guardrails · an app that already deploys
+**Ship one great demo, fast.**
 
-[Quickstart](#quickstart) · [Workflow](#workflow) · [Rules](#rules)
+Works with any AI agent, any stack, any hackathon.
 
 </div>
 
 <br>
 
-## Quickstart
+## Start
 
 ```bash
-git clone <this-repo> my-project && cd my-project
-git config core.hooksPath .githooks
-cd app && bun install && cp .env.example .env.local && bun dev
+git clone <this-repo> my-project
 ```
 
-Open [localhost:3000](http://localhost:3000). Paste the challenge into your AI agent and run `/update`.
+Give your AI agent the challenge, then run `/update`.
 
 <br>
 
-## Workflow
+## Flow
 
-| | Step | Skill |
-| :-: | --- | --- |
-| **1** |  Input the challenge, rules and any updates | `/update` |
-| **2** | Pick one idea worth building | `/analyze` · `/founder` |
-| **3** | Design it simply | `/architect` |
-| **4** | Build the core workflow | `/build` · `/design` · `/copy` |
-| **5** | Prove it works | `/test` · `/optimize` · `/audit` |
-| **6** | Ship and pitch | `/unslop` · `/submit` · `/pitch` |
+```
+/update → /analyze → /architect → /build → /test → /submit → /audit
+```
 
-Works with any AI that reads [`AGENTS.md`](AGENTS.md).
+Understand · pick · design · build · prove · pitch · check. `/update` on any new info.
 
 <br>
 
-## What's inside
+## Files
 
 | | |
 | --- | --- |
-| `app/` | Next.js · Bun · shadcn/ui · AI SDK, with a `/api/health` check |
-| `docs/` | The spec: requirements, deadlines, judging criteria |
-| `.agents/skills/` | Reusable AI skills |
-| `AGENTS.md` | Rules for every human and agent |
+| [`SPEC.md`](SPEC.md) | What we know |
+| [`AGENTS.md`](AGENTS.md) | How we work |
+| [`.agents/skills/`](.agents/skills) | What the AI can do |
 
 <br>
 
-## Rules
+## Principles
 
-- **One workflow, end to end.** Depth beats breadth.
-- **Real data, real numbers.** Every claim on a slide is measured.
-- **Clean repo.** A pre-commit hook blocks stray files, docs, secrets and raw data.
+**One workflow, end to end.** · **Real numbers.** · **One source of truth.**
 
 <br>
 
@@ -61,9 +51,9 @@ Works with any AI that reads [`AGENTS.md`](AGENTS.md).
 
 <br>
 
-- [ ] The rules allow pre-built code. If not, keep everything except `app/`
-- [ ] `app/` deployed once on Railway (root `app`, `ANTHROPIC_API_KEY` set) and `/api/health` returns `ok`
-- [ ] API keys have spending limits
-- [ ] One practice run on a fake challenge
+- [ ] Hello-world deployed
+- [ ] API keys with spending limits
+- [ ] Tools and agent set up
+- [ ] One practice run
 
 </details>
